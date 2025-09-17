@@ -1,12 +1,11 @@
-# React + Vite
+# Dashboard Bancário
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Isto é apenas um template de um painel administrativo, onde mostra gráficos e histórico de transações de um banco, tendo funções de filtro e autenticação (simulação).
 
-Currently, two official plugins are available:
+Todos os dados são apenas amostras e demonstração da aplicação.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Como usar:
+- clique neste [Link(https://banco-dashboard.vercel.app/)] e será redirecionado ao app, onde terá um login e uma senha teste.
+- ao acessar o dashboard poderá navegar entre as telas.
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
